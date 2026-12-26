@@ -34,7 +34,7 @@ I also create Persian content about **programming and AI** as [**@Tavoos.dev**](
 <div align="center">
 
 [![Download English Resume](https://img.shields.io/badge/⬇%20Download%20Resume-English-111111?style=for-the-badge&logo=googledrive&logoColor=85CED1)](https://drive.google.com/uc?export=download&id=1YIFPBEMoj1IFGat8088kXQADxxf0jWjU)
-[![Download Persian Resume](https://img.shields.io/badge/⬇%20دانلود%20رزومه-فارسی-426F73?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/uc?export=download&id=16B3MNleNtMZjfWY1NQ1oCU0gP-aGTybn)
+[![Download Persian Resume](https://img.shields.io/badge/⬇%20Download%20Resume-Persian-426F73?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/uc?export=download&id=16B3MNleNtMZjfWY1NQ1oCU0gP-aGTybn)
 
 </div>
 
@@ -82,6 +82,7 @@ A multi-page, mobile-first responsive website (home, travel request, gallery, ti
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=alitavousi83&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali Tavousi's GitHub stats"/>
+
 <img height="165" src="https://streak-stats.demolab.com?user=alitavousi83&theme=tokyonight&hide_border=true" alt="Ali Tavousi's GitHub streak"/>
 
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=alitavousi83&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Most used languages"/>
