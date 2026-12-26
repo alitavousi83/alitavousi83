@@ -9,8 +9,9 @@
 <div align="center">
 
 ## ─ ⋆⋅𖤓⋅⋆ ─ Social media ─ ⋆⋅𖤓⋅⋆ ─
-[![En-Resume-Download](https://img.shields.io/badge/Instagram-page-FF00FF?logo=instagram)](https://www.instagram.com/tavoos.dev)
-[![Fa-Resume-Download](https://img.shields.io/badge/YouTube-channel-red?logo=youtube)](https://www.youtube.com/@tavoosdev)
+[![youtube](https://img.shields.io/badge/YouTube-channel-red?logo=youtube)](https://www.youtube.com/@theTavoos)
+[![instagram](https://img.shields.io/badge/Instagram-page-FF00FF?logo=instagram)](https://www.instagram.com/tavoos.dev)
+
 
 
 
@@ -24,7 +25,7 @@
 [![Fa-Resume](https://img.shields.io/badge/Resume-persian-c30010?style=for-the-badge)](/Resume/Ali_Tavousi_CV_FA.pdf)
 [![Fa-Resume-Download](https://img.shields.io/badge/Download_Resume-persian-ee656e?style=for-the-badge)](https://drive.google.com/uc?export=download&id=1m2FfbyYFtV8aQA-f8OGU2thFC8QipaRW)
 
-[![portfolio](https://img.shields.io/badge/website-portfolio-9C27B0?style=for-the-badge)](./assets/Resume.pdf)
+[![portfolio](https://img.shields.io/badge/website-portfolio-9C27B0?style=for-the-badge)](https://alitavousi83.github.io/)
 
 
 </div>
