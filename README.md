@@ -1,169 +1,99 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6495ED,25:4F42B5,100:0EA5E9,50:6495ED,75:7DF9FF&section=header"/>
-<h1 align="center">Hi👋 , I'm <u>Ali Tavousi</u> 🩵💻</h1>
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0EA5E9&center=true&vCenter=true&random=false&width=700&lines=Front-End+Developer;Building+Modern+Web+Applications;Always+Learning+Something+New;Passionate+About+Programming" />
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:111111,50:426F73,100:85CED1&section=header&text=Ali%20Tavousi&fontSize=42&fontColor=EAF4F3&fontAlignY=38&desc=Front-End%20Developer%20%7C%20Tavoos.Dev&descSize=17&descAlignY=58" alt="Ali Tavousi — Front-End Developer"/>
 
 <div align="center">
 
-## ─ ⋆⋅𖤓⋅⋆ ─ Social media ─ ⋆⋅𖤓⋅⋆ ─
-[![youtube](https://img.shields.io/badge/YouTube-channel-red?logo=youtube)](https://www.youtube.com/@theTavoos)
-[![instagram](https://img.shields.io/badge/Instagram-page-FF00FF?logo=instagram)](https://www.instagram.com/tavoos.dev)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=426F73&center=true&vCenter=true&width=760&lines=Building+responsive%2C+user-friendly+websites;Front-End+Developer+%7C+HTML5+%C2%B7+CSS3+%C2%B7+JavaScript;Learning+Product+Design+%26+Product+Management;Sharing+AI+%26+programming+content+in+Persian" alt="Front-End Developer, learning Product Design and Product Management"/>
 
-
-
-
-## ─ ⋆⋅𖤓⋅⋆ ─ Resume ─ ⋆⋅𖤓⋅⋆ ─
-
-
-[![En-Resume](https://img.shields.io/badge/Resume-English-0A1172?style=for-the-badge)](/Resume/Ali_Tavousi_CV.pdf)
-[![En-Resume-Download](https://img.shields.io/badge/Download_Resume-English-3281B9?style=for-the-badge)](https://drive.google.com/uc?export=download&id=1ST0sv7JQIMe7KAxsa6A6wWss8o_GbE-V)
-
-
-[![Fa-Resume](https://img.shields.io/badge/Resume-persian-c30010?style=for-the-badge)](/Resume/Ali_Tavousi_CV_FA.pdf)
-[![Fa-Resume-Download](https://img.shields.io/badge/Download_Resume-persian-ee656e?style=for-the-badge)](https://drive.google.com/uc?export=download&id=1m2FfbyYFtV8aQA-f8OGU2thFC8QipaRW)
-
-[![portfolio](https://img.shields.io/badge/website-portfolio-9C27B0?style=for-the-badge)](https://alitavousi83.github.io/)
-
-
-</div>
-
-
-
-
-<div align="center">
-  
-
-## ─ ⋆⋅𖤓⋅⋆ ─ Tech Stack ─ ⋆⋅𖤓⋅⋆ ─
-
-<!--<img src='https://skillicons.dev/icons?i=git,github,html,css,js,bootstrap,react,nodejs,figma,vscode,vim,windows'/>-->
-<img src='https://skillicons.dev/icons?i=git,github,html,css,js,bootstrap,vscode,vim,windows'/>
+[![Website](https://img.shields.io/badge/Website-alitavousi83.github.io-111111?style=for-the-badge&logo=googlechrome&logoColor=85CED1)](https://alitavousi83.github.io/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40Tavoos.dev-426F73?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tavoos.dev)
+[![YouTube](https://img.shields.io/badge/YouTube-theTavoos-202A2C?style=for-the-badge&logo=youtube&logoColor=85CED1)](https://www.youtube.com/@theTavoos)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alitavousi83-426F73?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alitavousi83/)
+[![Gmail](https://img.shields.io/badge/Gmail-alitavousi83%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=85CED1)](mailto:alitavousi83@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## ◉ About Me
 
-I'm a passionate **Front-End Developer** from **Isfahan, Iran** who has loved programming since childhood.
+I'm a **Front-End Developer** who builds responsive, user-friendly websites and web applications with **HTML5, CSS3, JavaScript, Bootstrap, and jQuery**, with familiarity with **Node.js**.
 
-My journey started with Robotics and C++, later expanding into Web Development where I discovered my true passion.
+Alongside development, I'm interested in and currently learning **Product Design** and **Product Management**, so I can better account for user needs and product goals in design and development decisions.
 
-I enjoy creating clean, responsive, and user-friendly web applications while continuously learning modern technologies.
+I also create Persian content about **programming and AI** as [**@Tavoos.dev**](https://www.instagram.com/tavoos.dev) and have held an AI conference and online sessions. My C++ programming internship strengthened my debugging, code review, and problem-solving skills.
 
-# 🌍 Languages
-
- Persian — Native
-
- English — B2
-
----
-- 🔭 I’m currently working on  => **RideXpress website**
-
-- 🌱 I’m currently learning  => **Full stack web development bootcamp**
-
-- 👨‍💻 All of my projects are available at [https://github.com/alitavousi83](https://github.com/alitavousi83)
-
-- 💬 Ask me about => **html, css, java script**
-
-- ⚡ Fun fact **I`m so Talented**
-
-<br>
+- 🔭 Currently building and improving [**Tavoos.Dev**](https://alitavousi83.github.io/), my personal website
+- 🌱 Currently learning **Product Design** and **Product Management**
+- 💬 Ask me about **HTML, CSS, JavaScript, and front-end development**
+- 🌍 Persian (native) · English (upper-intermediate, B2)
 
 ---
 
-# 📌 Featured Project
+## ◉ Resume
 
-## 🚖 RideXpress
+<div align="center">
 
-A responsive intercity transportation website built using:
+[![Download English Resume](https://img.shields.io/badge/⬇%20Download%20Resume-English-111111?style=for-the-badge&logo=googledrive&logoColor=85CED1)](https://drive.google.com/uc?export=download&id=1YIFPBEMoj1IFGat8088kXQADxxf0jWjU)
+[![Download Persian Resume](https://img.shields.io/badge/⬇%20دانلود%20رزومه-فارسی-426F73?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/uc?export=download&id=16B3MNleNtMZjfWY1NQ1oCU0gP-aGTybn)
 
-- HTML5
-- CSS3
-- Bootstrap
-- JavaScript
-
-### Features
-
-✅ Responsive Design
-
-✅ Modern UI
-
-✅ Mobile Friendly
-
-✅ Clean Code
-
-🔗 Repository
-
-https://github.com/alitavousi83/RideXpress
+</div>
 
 ---
 
-## 🤝 Connect with Me
-
-[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:alitavousi83@gmail.com) **Alitavousi83@gmail.com**
-
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/alitavousi83/)**https://www.linkedin.com/in/alitavousi83/**
-
+## ◉ Tech Stack
 
 <div align="center">
 
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery,git,github,vscode,ps&perline=9" alt="HTML, CSS, JavaScript, Bootstrap, jQuery, Git, GitHub, VS Code, Photoshop"/>
 
+</div>
 
-## Stats
-
-
-
-![](https://github-readme-stats.vercel.app/api?username=alitavousi83&show_icons=true&theme=tokyonight)
-
-![](https://streak-stats.demolab.com?user=alitavousi83&theme=tokyonight)
-
-![](https://github-profile-trophy.vercel.app/?username=alitavousi83&theme=tokyonight&row=1&column=6)
-
-
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=alitavousi83&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-
+| Area | Skills |
+| --- | --- |
+| **Front-End** | HTML5 · CSS3 · JavaScript (ES6+) · Bootstrap 5 · jQuery · Responsive Web Design · DOM Manipulation |
+| **Languages & Runtime** | JavaScript · C++ · MATLAB · familiarity with Node.js |
+| **Design & Product** | UI Design Principles · Adobe Photoshop · learning Product Design & Product Management |
+| **Tools & Workflow** | Git · GitHub · VS Code · Microsoft Word, Excel & PowerPoint (ICDL certified) |
 
 ---
-<!--
-# 🏅 GitHub Trophies
+
+## ◉ Featured Projects
+
+### 🦚 [Tavoos.Dev — Personal Website](https://alitavousi83.github.io/)
+
+A responsive, right-to-left Persian personal website with introduction, courses, links, and resume pages, published on GitHub Pages and continually updated.
+
+### 🚖 [RideXpress — Intercity Ride-Booking Website](https://alitavousi83.github.io/RideXpress/)
+
+A multi-page, mobile-first responsive website (home, travel request, gallery, timeline, about, contact) built with HTML5, CSS3, Bootstrap 5, and vanilla JavaScript, featuring dynamic filterable announcement cards, client-side form validation with phone-number checks, and `localStorage` persistence.
+
+---
+
+## ◉ Honors
+
+- 🏆 **1st Place in Isfahan Province** in Mechanical Engineering Design at the **22nd National Skills Olympiad** of the Iran Technical and Vocational Training Organization — 2025
+- 🏅 **9th Place Nationally** in Mechanical Engineering Design at the **22nd National Skills Olympiad** of the Iran Technical and Vocational Training Organization — 2025
+- 🥇 **1st Place**, Blog Design Competition, Isfahan Province — 2018
+
+---
+
+## ◉ GitHub Stats
 
 <div align="center">
 
-![](https://github-profile-trophy.vercel.app/?username=alitavousi83&theme=tokyonight&no-frame=true&column=4)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alitavousi83&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali Tavousi's GitHub stats"/>
+<img height="165" src="https://streak-stats.demolab.com?user=alitavousi83&theme=tokyonight&hide_border=true" alt="Ali Tavousi's GitHub streak"/>
 
-</div>
--->
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=alitavousi83&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Most used languages"/>
 
-# 📈 Contribution Graph
+<img src="https://github-profile-trophy.vercel.app/?username=alitavousi83&theme=tokyonight&row=1&column=6&no-frame=true" alt="GitHub trophies"/>
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=alitavousi83&theme=tokyo-night)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alitavousi83&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
 
-</div>
+<img src="https://komarev.com/ghpvc/?username=alitavousi83&style=for-the-badge&color=426F73" alt="Profile views"/>
 
-
-<div align="center">
-
-![](https://komarev.com/ghpvc/?username=alitavousi83&style=for-the-badge&color=0e75b6)
-
-### ⭐ "Code. Learn. Build. Repeat."
+### ⭐ Code. Learn. Build. Repeat.
 
 </div>
 
-
-<div align="center">
-
-
-
-<img width="50%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&text=🚀I%20Never%20Stop%20Learning&reversal=false&fontColor=A7C7E7"/>
-
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3B82F6,100:0EA5E9&section=footer"/>
-
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:85CED1,50:426F73,100:111111&section=footer" alt=""/>
