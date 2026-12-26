@@ -68,16 +68,16 @@ A responsive, right-to-left Persian personal website with introduction, courses,
 A multi-page, mobile-first responsive website (home, travel request, gallery, timeline, about, contact) built with HTML5, CSS3, Bootstrap 5, and vanilla JavaScript, featuring dynamic filterable announcement cards, client-side form validation with phone-number checks, and `localStorage` persistence.
 
 ---
-
+<!-- 
 ## ◉ Honors
 
 - 🏆 **1st Place in Isfahan Province** in Mechanical Engineering Design at the **22nd National Skills Olympiad** of the Iran Technical and Vocational Training Organization — 2025
 - 🏅 **9th Place Nationally** in Mechanical Engineering Design at the **22nd National Skills Olympiad** of the Iran Technical and Vocational Training Organization — 2025
 - 🥇 **1st Place**, Blog Design Competition, Isfahan Province — 2018
 
----
+--- -->
 
-## ◉ GitHub Stats
+<!-- ## ◉ GitHub Stats
 
 <div align="center">
 
@@ -91,7 +91,7 @@ A multi-page, mobile-first responsive website (home, travel request, gallery, ti
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alitavousi83&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
 
-<img src="https://komarev.com/ghpvc/?username=alitavousi83&style=for-the-badge&color=426F73" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=alitavousi83&style=for-the-badge&color=426F73" alt="Profile views"/> -->
 
 ### ⭐ Code. Learn. Build. Repeat.
 
